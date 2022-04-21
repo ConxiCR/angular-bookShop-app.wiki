@@ -1,6 +1,5 @@
  ### xit fit xdescribe fdescribe
 
-## x ##
 
 `fit` delante de:
 
