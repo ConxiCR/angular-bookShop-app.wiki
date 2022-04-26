@@ -1,6 +1,6 @@
 ### Modelo explicado en los tests unitarios p.e. service ###
 
-### Otra modelo ###
+### Otro modelo ###
 ***Estructura***
 
             it('should create', inject([CartComponent], (testComponent: CartComponent) => {
